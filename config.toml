@@ -102,7 +102,6 @@ theme = "blowfish"
       { stack-overflow = "https://stackoverflow.com/users/369692/miro-a" },
       { github = "https://github.com/miroadamy" },
       { gitlab = "https://gitlab.com/miro.adamy" },
-      { x-twitter = "https://twitter.com/miroadamy" },
       { facebook = "https://www.facebook.com/miro.adamy" },
       { instagram = "https://www.instagram.com/miro.adamy/?hl=sk" },
     ]
